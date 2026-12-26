@@ -1,0 +1,6 @@
+{
+  "name": "Shield Engineering",
+  "description": "Shield for Engineering Services & General Supply — Mechanical & steel structure fabrication, industrial plant maintenance, shutdowns, and turnkey engineering solutions in Egypt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
